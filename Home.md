@@ -6,7 +6,7 @@ Welcome to the oni wiki!
 **Prerequisites**
 
 * Create Github acc - [github](https://github.com/)
-* Create AWS account - [AWS](https://aws.amazon.com/)
+* Create AWS account - [AWS](https://aws.amazon.com/) and follow this guide 
 * Local Linux Machine
   + Download virtualisation software (VirtualBox 6 for CentOS 7) - [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads). Once downloaded, run the .exe file and install on your PC.
   + Download OS (CentOS 7) - [CentOS 7 DVD ISO](https://www.centos.org/download/)
